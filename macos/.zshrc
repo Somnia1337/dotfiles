@@ -74,7 +74,7 @@ alias rm='command rm -I'
 alias tarc='tar --disable-copyfile --exclude=".DS_Store" --exclude=".git" -caf'
 alias tarl='tar -tf'
 alias tarx='tar -xkf'
-alias tys'typstyle -i'
+alias tys='typstyle -i'
 alias yt='yt-dlp --cookies-from-browser brave -o "%(title)s.%(ext)s"'
 
 # zsh

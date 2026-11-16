@@ -20,8 +20,5 @@ tap:
 exc:
   tap --cli ~/Music/local/C418/Excursions --vol 40
 
-r ip src:
-  rsync -avz {{src}} somnia1337@{{ip}}:/home/somnia1337
-
 rsinput:
     rm -rf ~/Library/Containers/com.apple.inputmethod.SCIM
