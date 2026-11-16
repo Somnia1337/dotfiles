@@ -5,6 +5,7 @@ zshHistory="$HOME/.zsh_history"
 export BUN_INSTALL="$HOME/.bun"
 export CONFIG="$HOME/.config"
 export DEEPSEEK_API_KEY=<hidden>
+export EDITOR="zed --wait"
 export GITHUB_TOKEN=<hidden>
 export HTTP_PROXY="http://127.0.0.1:7897"
 export HTTPS_PROXY=$HTTP_PROXY
@@ -46,6 +47,7 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 
 # compact
 alias c='cargo'
+alias copy='pbcopy'
 alias dr='tldr'
 alias f='fastfetch'
 alias g='git'
@@ -55,6 +57,7 @@ alias rs='restic'
 alias sf='stockfish'
 alias sudo='sudo '
 alias tm='tmux'
+alias ty='typst'
 alias zj='zellij'
 
 alias cpf='pbcopy <'
@@ -71,6 +74,7 @@ alias rm='command rm -I'
 alias tarc='tar --disable-copyfile --exclude=".DS_Store" --exclude=".git" -caf'
 alias tarl='tar -tf'
 alias tarx='tar -xkf'
+alias tys'typstyle -i'
 alias yt='yt-dlp --cookies-from-browser brave -o "%(title)s.%(ext)s"'
 
 # zsh
@@ -81,6 +85,7 @@ alias zm='vim $zshConfig'
 alias zs='source $zshConfig'
 
 # py-script
+con() { paste -sd ' ' "$@"; }
 rn3() { $HOME/code/python/py-script/rn3.py "$@"; }
 
 # backup

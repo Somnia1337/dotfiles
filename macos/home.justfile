@@ -22,3 +22,6 @@ exc:
 
 r ip src:
   rsync -avz {{src}} somnia1337@{{ip}}:/home/somnia1337
+
+rsinput:
+    rm -rf ~/Library/Containers/com.apple.inputmethod.SCIM
