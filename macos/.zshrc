@@ -11,6 +11,7 @@ export HTTP_PROXY="http://127.0.0.1:7897"
 export HTTPS_PROXY=$HTTP_PROXY
 export LANG=zh_CN.UTF-8
 export PYTHON_HISTORY=/dev/null
+export RUSTC_WRAPPER=sccache
 
 path=(
   "/opt/homebrew/bin"
@@ -137,6 +138,12 @@ y() {
 
 source $(brew --prefix)/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 
-if [[ $- == *i* ]]; then
+if [[ $- == *i* ]] &&
+   [[ -n ${GHOSTTY_RESOURCES_DIR:-} ]] &&
+   [[ ${TERM_PROGRAM:-} == ghostty ]] &&
+   [[ -z ${FASTFETCH_ALREADY_SHOWN:-} ]]; then
+
   fastfetch --logo none
+
+  export FASTFETCH_ALREADY_SHOWN=1
 fi

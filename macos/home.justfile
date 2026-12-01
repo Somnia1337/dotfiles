@@ -22,3 +22,6 @@ exc:
 
 rsinput:
     rm -rf ~/Library/Containers/com.apple.inputmethod.SCIM
+
+fund:
+    python3 ~/code/python/py-script/fund.py

@@ -12,3 +12,6 @@ rm = "remove"
 rr = ["run", "--release"]
 t = "test"
 tr = ["test", "--release"]
+
+[build]
+rustc-wrapper = "sccache"
